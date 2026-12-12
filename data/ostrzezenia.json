@@ -1,0 +1,16 @@
+{
+ "updated": "2026-12-12T19:02:29+00:00",
+ "source": "https://meteo.imgw.pl/",
+ "items": [
+  {
+   "id": "Sk20261212103742513",
+   "zdarzenie": "Oblodzenie",
+   "stopien": 1,
+   "prawdopodobienstwo": "80",
+   "od": "2026-12-12T17:00",
+   "do": "2026-12-13T10:00",
+   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna około -3°C, temperatura minimalna przy gruncie około -6°C.",
+   "komentarz": "Brak."
+  }
+ ]
+}
