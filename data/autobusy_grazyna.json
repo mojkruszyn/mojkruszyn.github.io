@@ -1,0 +1,138 @@
+{
+ "zrodlo": "grazyna",
+ "nazwa": "Przewozy Grażyna",
+ "operator": "Firma Usługowo-Handlowa „Grażyna”",
+ "url": "http://przewozygrazyna.pl/szczytnica.html",
+ "wazny_od": "2026-11-02",
+ "uwagi": [
+  "Autobusy nie kursują: 24 i 31.XII, w Wielką Sobotę oraz dnia: 02.01.2027"
+ ],
+ "legenda": {
+  "6": "kursuje w soboty (oprócz świąt)",
+  "7": "kursuje w niedziele i święta",
+  "f": "nie kursuje w okresie ferii letnich i zimowych oraz szkolnych przerw świątecznych (oznaczenie Grażyny)",
+  "H": "kursuje w okresie ferii letnich i zimowych oraz szkolnych przerw świątecznych (oznaczenie Grażyny)",
+  "x": "nie kursuje w dniu wskazanym przez przewoźnika: 02.01.2027"
+ },
+ "nie_kursuje": [
+  "2027-01-02"
+ ],
+ "pobrano": "2026-12-20T10:47:36+01:00",
+ "przystanki": [
+  {
+   "id": "grazyna-ulcyprysowa",
+   "nazwa": "Kruszyn, ul. Cyprysowa",
+   "zrodlo": "grazyna",
+   "kursy": [
+    {
+     "kierunek": "Szczytnica",
+     "przez": [],
+     "przewoznik": "Grażyna",
+     "godziny": [
+      "05:45 6nx",
+      "06:40 Dnx",
+      "07:45 D6nx",
+      "08:55 Dnx",
+      "10:35 D6nx",
+      "12:35 Dnx",
+      "13:30 6nx",
+      "14:20 Dnx",
+      "15:25 Dnx",
+      "16:35 Dnx",
+      "18:25 Dnx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grazyna-ulglowna",
+   "nazwa": "Kruszyn, ul. Główna",
+   "zrodlo": "grazyna",
+   "kursy": [
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [],
+     "przewoznik": "Grażyna",
+     "godziny": [
+      "06:12 D6nx",
+      "07:12 Dnx",
+      "08:27 D6nx",
+      "09:27 Dnx",
+      "11:12 D6nx",
+      "13:12 Dnx",
+      "14:02 6nx",
+      "14:52 Dnx",
+      "16:02 Dnx",
+      "17:22 Dnx"
+     ]
+    },
+    {
+     "kierunek": "Szczytnica",
+     "przez": [],
+     "przewoznik": "Grażyna",
+     "godziny": [
+      "05:44 6nx",
+      "06:39 Dnx",
+      "07:44 D6nx",
+      "08:54 Dnx",
+      "10:34 D6nx",
+      "12:34 Dnx",
+      "13:29 6nx",
+      "14:19 Dnx",
+      "15:24 Dnx",
+      "16:34 Dnx",
+      "18:24 Dnx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grazyna-ulkasztanowa",
+   "nazwa": "Kruszyn, ul. Kasztanowa",
+   "zrodlo": "grazyna",
+   "kursy": [
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [],
+     "przewoznik": "Grażyna",
+     "godziny": [
+      "06:13 D6nx",
+      "07:13 Dnx",
+      "08:28 D6nx",
+      "09:28 Dnx",
+      "11:13 D6nx",
+      "13:13 Dnx",
+      "14:03 6nx",
+      "14:53 Dnx",
+      "16:03 Dnx",
+      "17:23 Dnx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grazyna-ulorzechowa",
+   "nazwa": "Kruszyn, ul. Orzechowa",
+   "zrodlo": "grazyna",
+   "kursy": [
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [],
+     "przewoznik": "Grażyna",
+     "godziny": [
+      "06:14 D6nx",
+      "07:14 Dnx",
+      "08:29 D6nx",
+      "09:29 Dnx",
+      "11:14 D6nx",
+      "13:14 Dnx",
+      "14:04 6nx",
+      "14:54 Dnx",
+      "16:04 Dnx",
+      "17:24 Dnx"
+     ]
+    }
+   ]
+  }
+ ]
+}
