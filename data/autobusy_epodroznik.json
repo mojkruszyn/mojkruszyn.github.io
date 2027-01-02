@@ -1,0 +1,376 @@
+{
+ "zrodlo": "epodroznik",
+ "nazwa": "e-podróżnik.pl",
+ "url": "https://www.e-podroznik.pl/",
+ "legenda": {
+  "6": "kursuje w soboty",
+  "7": "kursuje w niedziele i święta"
+ },
+ "pobrano": "2026-12-20T10:55:49+01:00",
+ "przystanki": [
+  {
+   "id": "ep-108008",
+   "nazwa": "Kruszyn 1",
+   "zrodlo": "epodroznik",
+   "url": "https://www.e-podroznik.pl/public/timeTableSearcherResults.do?stopId=108008",
+   "kursy": [
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "06:22 Dm",
+      "07:23 Dm",
+      "07:28 Dm",
+      "08:23 Td",
+      "14:57 Dm",
+      "17:10 Dm",
+      "19:52 Tdn"
+     ]
+    },
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [
+      "Łaziska"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "10:54 Dm",
+      "13:09 Td",
+      "15:29 Tdn",
+      "17:19 Dm"
+     ]
+    },
+    {
+     "kierunek": "Lipiany",
+     "przez": [],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "14:53 Dm",
+      "16:13 Dm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep-108087",
+   "nazwa": "Kruszyn 2",
+   "zrodlo": "epodroznik",
+   "url": "https://www.e-podroznik.pl/public/timeTableSearcherResults.do?stopId=108087",
+   "kursy": [
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "05:19 Edn",
+      "06:18 Dm",
+      "07:18 Dm",
+      "07:22 Dm",
+      "07:23 Dm",
+      "08:18 Td",
+      "12:18 Edn",
+      "13:28 Dm",
+      "14:53 Dm",
+      "16:28 Dm",
+      "17:05 Dm",
+      "17:37 Edn",
+      "19:48 Tdn",
+      "23:11 Dm"
+     ]
+    },
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [
+      "Łaziska"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "10:57 Dm",
+      "13:12 Td",
+      "15:32 Tdn",
+      "17:22 Dm"
+     ]
+    },
+    {
+     "kierunek": "Lipiany",
+     "przez": [],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "14:58 Dm",
+      "16:18 Dm"
+     ]
+    },
+    {
+     "kierunek": "Szczytnica",
+     "przez": [
+      "Tomaszów Bolesławiecki"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "08:22 Edn",
+      "12:43 Dm",
+      "14:49 Edn",
+      "15:48 Dm",
+      "16:41 Edn",
+      "22:34 Dm"
+     ]
+    },
+    {
+     "kierunek": "Wilczy Las",
+     "przez": [
+      "Tomaszów Bolesławiecki"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "06:35 Dm"
+     ]
+    },
+    {
+     "kierunek": "Wilczy Las",
+     "przez": [
+      "Tomaszów Bolesławiecki",
+      "Szczytnica"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "14:49 Edn",
+      "16:41 Edn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep-969658",
+   "nazwa": "Kruszyn, Bukowa",
+   "zrodlo": "epodroznik",
+   "url": "https://www.e-podroznik.pl/public/timeTableSearcherResults.do?stopId=969658",
+   "kursy": [
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "07:22 Dm",
+      "08:22 Td"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep-108191",
+   "nazwa": "Kruszyn, Orzechowa",
+   "zrodlo": "epodroznik",
+   "url": "https://www.e-podroznik.pl/public/timeTableSearcherResults.do?stopId=108191",
+   "kursy": [
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "05:23 Edn",
+      "05:41 Dm",
+      "06:21 Dm",
+      "07:21 Dm",
+      "07:26 Dm",
+      "07:27 Dm",
+      "08:21 Td",
+      "10:06 Td",
+      "12:22 Edn",
+      "13:32 Dm",
+      "13:42 Dm",
+      "14:52 CSdn",
+      "14:56 Dm",
+      "15:50 Dm",
+      "16:32 Dm",
+      "17:09 Dm",
+      "17:41 Edn",
+      "19:17 Dm",
+      "19:51 Tdn",
+      "23:15 Dm"
+     ]
+    },
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [
+      "Kraśnik Górny"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "07:39 Dm"
+     ]
+    },
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [
+      "Łaziska"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "11:00 Dm",
+      "13:15 Td",
+      "15:35 Tdn",
+      "17:25 Dm"
+     ]
+    },
+    {
+     "kierunek": "Lipiany",
+     "przez": [],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "14:54 Dm",
+      "16:14 Dm"
+     ]
+    },
+    {
+     "kierunek": "Lipiany",
+     "przez": [
+      "Kraśnik Górny"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "09:09 Td",
+      "12:44 Dm",
+      "13:54 CSdn",
+      "18:19 Dm"
+     ]
+    },
+    {
+     "kierunek": "Szczytnica",
+     "przez": [
+      "Tomaszów Bolesławiecki"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "08:18 Edn",
+      "12:38 Dm",
+      "14:44 Edn",
+      "15:43 Dm",
+      "16:39 Edn",
+      "22:30 Dm"
+     ]
+    },
+    {
+     "kierunek": "Wilczy Las",
+     "przez": [
+      "Tomaszów Bolesławiecki"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "06:33 Dm"
+     ]
+    },
+    {
+     "kierunek": "Wilczy Las",
+     "przez": [
+      "Tomaszów Bolesławiecki",
+      "Szczytnica"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "14:44 Edn",
+      "16:39 Edn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ep-108195",
+   "nazwa": "Kruszyn, Szkoła",
+   "zrodlo": "epodroznik",
+   "url": "https://www.e-podroznik.pl/public/timeTableSearcherResults.do?stopId=108195",
+   "kursy": [
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "05:22 Edn",
+      "06:19 Dm",
+      "07:19 Dm",
+      "07:25 Dm",
+      "08:19 Td",
+      "12:21 Edn",
+      "13:31 Dm",
+      "14:54 Dm",
+      "16:31 Dm",
+      "17:07 Dm",
+      "17:40 Edn",
+      "19:49 Tdn",
+      "23:14 Dm"
+     ]
+    },
+    {
+     "kierunek": "Bolesławiec",
+     "przez": [
+      "Łaziska"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "10:58 Dm",
+      "13:13 Td",
+      "15:33 Tdn",
+      "17:23 Dm"
+     ]
+    },
+    {
+     "kierunek": "Lipiany",
+     "przez": [],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "14:56 Dm",
+      "16:16 Dm"
+     ]
+    },
+    {
+     "kierunek": "Szczytnica",
+     "przez": [
+      "Tomaszów Bolesławiecki"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "08:20 Edn",
+      "12:40 Dm",
+      "14:46 Edn",
+      "15:45 Dm",
+      "22:32 Dm"
+     ]
+    },
+    {
+     "kierunek": "Wilczy Las",
+     "przez": [
+      "Tomaszów Bolesławiecki",
+      "Szczytnica"
+     ],
+     "przewoznik": "PKS w Bolesławcu Spółka z o.o.",
+     "uwagi": [],
+     "godziny": [
+      "14:46 Edn"
+     ]
+    }
+   ]
+  }
+ ]
+}
